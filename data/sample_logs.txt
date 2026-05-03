@@ -1,0 +1,5 @@
+May 03 10:00:01 server sshd[1234]: Failed password for root from 192.168.1.10 port 22 ssh2
+May 03 10:05:22 server sshd[1235]: Accepted password for admin from 192.168.1.15 port 22 ssh2
+May 03 10:10:00 server systemd[1]: Started System Logging Service.
+May 03 10:15:45 server sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/sbin/reboot
+May 03 10:20:11 server kernel: [123.456] usb 1-1: new high-speed USB device found, idVendor=1d10, idProduct=2091

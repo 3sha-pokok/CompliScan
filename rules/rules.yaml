@@ -1,0 +1,55 @@
+- id: RULE-001
+  framework: NIST
+  description: "Ensure root login is disabled via SSH"
+  condition: "config['ssh']['permit_root_login'] == False"
+  severity: high
+  remediation: "Set 'PermitRootLogin no' in /etc/ssh/sshd_config"
+
+- id: RULE-002
+  framework: ISO27001
+  description: "Strong password policy enforced (min length 12)"
+  condition: "config['auth']['password_min_length'] >= 12"
+  severity: medium
+  remediation: "Update /etc/security/pwquality.conf to set minlen = 12"
+
+- id: RULE-003
+  framework: IEC62443
+  description: "System firewall is enabled"
+  condition: "config['network']['firewall_enabled'] == True"
+  severity: high
+  remediation: "Enable ufw or firewalld: 'sudo systemctl enable --now ufw'"
+
+- id: RULE-004
+  framework: NIST
+  description: "Centralized logging is enabled"
+  condition: "config['logging']['centralized_enabled'] == True"
+  severity: medium
+  remediation: "Configure rsyslog or journald to send logs to a remote syslog server"
+
+- id: RULE-005
+  framework: ISO27001
+  description: "No deprecated crypto algorithms (SHA-1) in use"
+  condition: " 'SHA-1' not in config['crypto']['algorithms']"
+  severity: high
+  remediation: "Update system crypto policies to disable SHA-1"
+
+- id: RULE-006
+  framework: IEC62443
+  description: "USB ports disabled for industrial controllers"
+  condition: "config['hardware']['usb_disabled'] == True"
+  severity: medium
+  remediation: "Disable USB ports in BIOS or via kernel module blacklist"
+
+- id: RULE-007
+  framework: NIST
+  description: "Sudo access restricted to authorized users"
+  condition: "len(config['auth']['sudoers']) < 10"
+  severity: low
+  remediation: "Review /etc/sudoers and remove unnecessary users"
+
+- id: RULE-008
+  framework: ISO27001
+  description: "Audit logs are rotating regularly"
+  condition: "config['logging']['rotation_enabled'] == True"
+  severity: low
+  remediation: "Configure logrotate for /var/log/auth.log"

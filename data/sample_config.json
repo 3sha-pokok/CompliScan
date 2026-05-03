@@ -1,0 +1,22 @@
+{
+  "ssh": {
+    "permit_root_login": true
+  },
+  "auth": {
+    "password_min_length": 8,
+    "sudoers": ["admin", "user1", "user2", "user3", "user4", "user5", "user6", "user7", "user8", "user9", "user10", "user11"]
+  },
+  "network": {
+    "firewall_enabled": false
+  },
+  "logging": {
+    "centralized_enabled": true,
+    "rotation_enabled": true
+  },
+  "crypto": {
+    "algorithms": ["AES-256", "SHA-256", "SHA-1"]
+  },
+  "hardware": {
+    "usb_disabled": false
+  }
+}
