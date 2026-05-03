@@ -36,6 +36,16 @@ streamlit run app.py
 
 The app will start a local server (usually at `http://localhost:8501`). Open this URL in your browser to view the compliance report.
 
+##Screenshots
+<img width="1364" height="377" alt="image" src="https://github.com/user-attachments/assets/22450790-a3fe-41c2-8201-6e0e5936fff3" />
+<img width="988" height="520" alt="image" src="https://github.com/user-attachments/assets/56b0ed19-a269-4667-a406-1cacbb1c9e07" />
+<img width="972" height="432" alt="image" src="https://github.com/user-attachments/assets/e75f29a6-11c3-4e9f-9414-34a9c3cadc09" />
+<img width="749" height="498" alt="image" src="https://github.com/user-attachments/assets/442e211f-cfa7-4ad8-9fa7-4b01c5ceca0f" />
+
+
+
+
+
 ## Project Structure
 ```text
 compliance-checker/
